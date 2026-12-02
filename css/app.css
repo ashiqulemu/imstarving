@@ -136,6 +136,9 @@ html {
   color: #fff;
 }
 
+.products {
+  margin-bottom: 12px;
+}
 .products a {
   text-decoration: none;
 }
