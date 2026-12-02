@@ -10,7 +10,7 @@
      src: url('../fonts/TaylorBold.woff');
  }
 
- 
+
 
  //  variables
 
@@ -20,8 +20,8 @@
 
  // classes
 
- .bg-theme-primary{
-    background: $primary;
+ .bg-theme-primary {
+     background: $primary;
  }
 
  iconify-icon {
@@ -31,24 +31,35 @@
  body {
      background: #f1f1f1;
      font-family: TaylorLight;
-     
- }
-.nl-wrap{
-    display: none;
-}
- html{
-    scroll-behavior: smooth;
+
  }
 
- #one, #two, #three, #four, #five, #six, #seven, #eight, #nine{
-    scroll-margin-top: 120px;
-    @media(max-width:768px){
-        scroll-margin-top: 160px;
-    }
+ .nl-wrap {
+     display: none;
  }
 
- :target{
-    scroll-padding-top: 120px;
+ html {
+     scroll-behavior: smooth;
+ }
+
+ #one,
+ #two,
+ #three,
+ #four,
+ #five,
+ #six,
+ #seven,
+ #eight,
+ #nine {
+     scroll-margin-top: 120px;
+
+     @media(max-width:768px) {
+         scroll-margin-top: 190px;
+     }
+ }
+
+ :target {
+     scroll-padding-top: 120px;
  }
 
  // Header
@@ -101,16 +112,17 @@
 
  }
 
- .section-title{
-    text-align: center;
-    color: $primary;
+ .section-title {
+     text-align: center;
+     color: $primary;
      font-family: TaylorBold;
      margin-bottom: 40px;
  }
 
  .breadcrumb-custom {
-        position: sticky;
-    top: 0;
+     position: sticky;
+     top: 0;
+
      .breadcrumb {
          background: #FAFAFA;
      }
@@ -120,12 +132,13 @@
          justify-content: center;
          align-items: center;
          background: $white;
+         padding: 20px;
 
-         .menu-items{
-            &.active{
+         .menu-items {
+             &.active {
                  background: #640813;
-                         color: #fff;
-            }
+                 color: #fff;
+             }
          }
 
          ul {
@@ -141,8 +154,8 @@
                      text-decoration: none;
                      font-family: TaylorBold;
                      color: $primary;
-                     padding: 5px 10px;
-                     border-radius: 4px; 
+                     padding: 5px 12px;
+                     border-radius: 20px;
 
                      &:hover {
                          background: #640813;

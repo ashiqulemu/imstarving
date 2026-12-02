@@ -27,12 +27,28 @@ html {
   scroll-behavior: smooth;
 }
 
-#one, #two, #three, #four, #five, #six, #seven, #eight, #nine {
+#one,
+#two,
+#three,
+#four,
+#five,
+#six,
+#seven,
+#eight,
+#nine {
   scroll-margin-top: 120px;
 }
 @media (max-width: 768px) {
-  #one, #two, #three, #four, #five, #six, #seven, #eight, #nine {
-    scroll-margin-top: 160px;
+  #one,
+  #two,
+  #three,
+  #four,
+  #five,
+  #six,
+  #seven,
+  #eight,
+  #nine {
+    scroll-margin-top: 190px;
   }
 }
 
@@ -91,6 +107,7 @@ html {
   justify-content: center;
   align-items: center;
   background: #ffffff;
+  padding: 20px;
 }
 .breadcrumb-custom .menus .menu-items.active {
   background: #640813;
@@ -109,8 +126,8 @@ html {
   text-decoration: none;
   font-family: TaylorBold;
   color: #640813;
-  padding: 5px 10px;
-  border-radius: 4px;
+  padding: 5px 12px;
+  border-radius: 20px;
 }
 .breadcrumb-custom .menus ul li a:hover {
   background: #640813;
