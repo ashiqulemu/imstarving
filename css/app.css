@@ -91,6 +91,39 @@ html {
   margin-bottom: 40px;
 }
 
+.selected-items {
+  position: relative;
+}
+.selected-items .radioItems:checked ~ label {
+  border: 2px solid #640813;
+}
+.selected-items label {
+  width: 100%;
+  min-height: 130px;
+  border: 1px solid #f5f5f5;
+}
+.selected-items .radioItems {
+  position: absolute;
+  accent-color: #640813;
+  height: 20px;
+  width: 20px;
+  right: 8px;
+  top: 7px;
+}
+
+.btn-custom {
+  flex: 1;
+  border: 0;
+  background: #640813;
+  padding: 15px;
+  color: #fff;
+  text-align: center;
+}
+
+.priceArea {
+  flex-basis: 160px;
+}
+
 .breadcrumb-custom {
   position: sticky;
   top: 0;
