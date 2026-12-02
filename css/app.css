@@ -147,6 +147,7 @@ html {
 }
 .products .info h5 {
   color: #000;
+  margin: 0;
 }
 .products:hover .info {
   background: rgb(235, 235, 235);
