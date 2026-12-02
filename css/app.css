@@ -1,0 +1,130 @@
+@font-face {
+  font-family: TaylorLight;
+  src: url("../fonts/TaylorLight.woff");
+}
+@font-face {
+  font-family: TaylorBold;
+  src: url("../fonts/TaylorBold.woff");
+}
+.bg-theme-primary {
+  background: #640813;
+}
+
+iconify-icon {
+  font-size: 24px;
+}
+
+body {
+  background: #f1f1f1;
+  font-family: TaylorLight;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#one, #two, #three, #four, #five, #six, #seven, #eight, #nine {
+  scroll-margin-top: 120px;
+}
+@media (max-width: 768px) {
+  #one, #two, #three, #four, #five, #six, #seven, #eight, #nine {
+    scroll-margin-top: 160px;
+  }
+}
+
+:target {
+  scroll-padding-top: 120px;
+}
+
+.header-main {
+  background: #640813;
+}
+.header-main .drawer-header {
+  background: #ffffff;
+}
+.header-main .drawer-body {
+  background: #640813;
+}
+@media (max-width: 768px) {
+  .header-main .drawer-body .navbar-nav {
+    margin-left: 0;
+  }
+}
+.header-main .navbar-toggler {
+  background: #ffffff;
+}
+.header-main .navbar-toggler iconify-icon {
+  font-size: 40px;
+  color: #640813;
+}
+.header-main .navbar {
+  background: transparent;
+  font-family: TaylorBold;
+}
+.header-main .navbar .navbar-brand img {
+  width: 150px;
+}
+.header-main .navbar .navbar-nav li a {
+  color: #ffffff;
+}
+
+.section-title {
+  text-align: center;
+  color: #640813;
+  font-family: TaylorBold;
+  margin-bottom: 40px;
+}
+
+.breadcrumb-custom {
+  position: sticky;
+  top: 0;
+}
+.breadcrumb-custom .breadcrumb {
+  background: #FAFAFA;
+}
+.breadcrumb-custom .menus {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+}
+.breadcrumb-custom .menus .menu-items.active {
+  background: #640813;
+  color: #fff;
+}
+.breadcrumb-custom .menus ul {
+  margin: 0;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.breadcrumb-custom .menus ul li {
+  list-style-type: none;
+}
+.breadcrumb-custom .menus ul li a {
+  text-decoration: none;
+  font-family: TaylorBold;
+  color: #640813;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+.breadcrumb-custom .menus ul li a:hover {
+  background: #640813;
+  color: #fff;
+}
+
+.products a {
+  text-decoration: none;
+}
+.products .info {
+  font-family: TaylorBold;
+}
+.products .info h4 {
+  color: #640813;
+}
+.products .info h5 {
+  color: #000;
+}
+.products:hover .info {
+  background: rgb(235, 235, 235);
+}/*# sourceMappingURL=app.css.map */
