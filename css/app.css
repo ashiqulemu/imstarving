@@ -48,7 +48,7 @@ html {
   #seven,
   #eight,
   #nine {
-    scroll-margin-top: 250px;
+    scroll-margin-top: 230px;
   }
 }
 
@@ -118,6 +118,12 @@ html {
   display: flex;
   gap: 6px;
   flex-wrap: wrap;
+  padding: 0;
+}
+@media (max-width: 768px) {
+  .breadcrumb-custom .menus ul {
+    justify-content: center;
+  }
 }
 .breadcrumb-custom .menus ul li {
   list-style-type: none;
