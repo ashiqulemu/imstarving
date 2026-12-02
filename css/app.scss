@@ -54,13 +54,13 @@
      scroll-margin-top: 120px;
 
      @media(max-width:768px) {
-         scroll-margin-top: 200px;
+         scroll-margin-top: 210px;
      }
  }
 
- :target {
-     scroll-padding-top: 120px;
- }
+//  :target {
+//      scroll-padding-top: 120px;
+//  }
 
  // Header
 
